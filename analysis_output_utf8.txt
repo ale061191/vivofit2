@@ -1,0 +1,31 @@
+﻿Analyzing vivofit2-main...                                      
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\components\routine_card.dart:79:45 - deprecated_member_use
+  error - The method 'read' isn't defined for the type 'BuildContext' - lib\navigation\app_routes.dart:56:35 - undefined_method
+   info - Don't use 'BuildContext's across async gaps - lib\screens\analytics\analytics_screen.dart:40:54 - use_build_context_synchronously
+  error - 1 positional argument expected by 'getCurrentUser', but 0 found - lib\screens\analytics\analytics_screen.dart:81:51 - not_enough_positional_arguments
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\main_screen.dart:95:37 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\screens\membership\activate_membership_screen.dart:80:27 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\membership\subscription_plans_screen.dart:54:9 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:175:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:207:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:212:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:218:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:249:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:295:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:313:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\membership\subscription_plans_screen.dart:351:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding\post_registration_onboarding_screen.dart:129:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding\post_registration_onboarding_screen.dart:191:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding\post_registration_onboarding_screen.dart:228:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\professionals\professionals_screen.dart:365:24 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\screens\professionals\professionals_screen.dart:383:9 - library_private_types_in_public_api
+   info - Invalid use of a private type in a public API - lib\screens\professionals\professionals_screen.dart:385:60 - library_private_types_in_public_api
+  error - The getter 'currentUser' isn't defined for the type 'InsForgeUserService' - lib\screens\profile\profile_screen.dart:53:32 - undefined_getter
+  error - The getter 'currentUser' isn't defined for the type 'InsForgeUserService' - lib\screens\profile\profile_screen.dart:136:36 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile\profile_screen.dart:463:55 - deprecated_member_use
+warning - The declaration '_getRankColor' isn't referenced - lib\screens\ranking\ranking_screen.dart:303:9 - unused_element
+   info - Use 'const' for final variables initialized to a constant value - lib\services\insforge_client.dart:7:10 - prefer_const_declarations
+   info - Use 'const' for final variables initialized to a constant value - lib\services\insforge_client.dart:8:10 - prefer_const_declarations
+warning - The value of the local variable 'lastDate' isn't used - lib\services\insforge_workout_service.dart:99:18 - unused_local_variable
+
